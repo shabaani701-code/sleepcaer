@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SleepCare Libya - Contact us for CPAP/BIPAP rental and monitoring services">
+    <title>اتصل بنا - SleepCare Libya</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.svg" alt="SleepCare Libya Logo" width="40" height="40">
+                <span class="logo-text">SleepCare Libya</span>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" data-en="Home" data-ar="الرئيسية">الرئيسية</a></li>
+                <li><a href="services.html" data-en="Services" data-ar="الخدمات">الخدمات</a></li>
+                <li><a href="doctors.html" data-en="Doctors" data-ar="الأطباء">الأطباء</a></li>
+                <li><a href="about.html" data-en="About Us" data-ar="من نحن">من نحن</a></li>
+                <li><a href="contact.html" class="active" data-en="Contact" data-ar="اتصل بنا">اتصل بنا</a></li>
+            </ul>
+            
+            <div class="nav-controls">
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+                    <span class="lang-en">EN</span>
+                    <span class="lang-ar">AR</span>
+                </button>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-en="Contact Us" data-ar="اتصل بنا">اتصل بنا</h1>
+            <p data-en="Get in touch for CPAP/BIPAP services and consultations" data-ar="تواصل معنا لخدمات CPAP/BIPAP والاستشارات">تواصل معنا لخدمات CPAP/BIPAP والاستشارات</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2 data-en="Send Us a Message" data-ar="أرسل لنا رسالة">أرسل لنا رسالة</h2>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name" data-en="Full Name" data-ar="الاسم الكامل">الاسم الكامل</label>
+                            <input type="text" id="name" name="name" required placeholder="أدخل اسمك الكامل">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone" data-en="Phone Number" data-ar="رقم الهاتف">رقم الهاتف</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+218XXXXXXXXX">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="city" data-en="City" data-ar="المدينة">المدينة</label>
+                            <select id="city" name="city" required>
+                                <option value="" data-en="Select your city" data-ar="اختر مدينتك">اختر مدينتك</option>
+                                <option value="tripoli" data-en="Tripoli" data-ar="طرابلس">طرابلس</option>
+                                <option value="benghazi" data-en="Benghazi" data-ar="بنغازي">بنغازي</option>
+                                <option value="misrata" data-en="Misrata" data-ar="مصراتة">مصراتة</option>
+                                <option value="其他地方" data-en="Other" data-ar="أخرى">أخرى</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="type" data-en="I am a" data-ar="أنا">أنا</label>
+                            <select id="type" name="type" required>
+                                <option value="" data-en="Select type" data-ar="اختر النوع">اختر النوع</option>
+                                <option value="patient" data-en="Patient" data-ar="مريض">مريض</option>
+                                <option value="doctor" data-en="Doctor" data-ar="طبيب">طبيب</option>
+                                <option value="provider" data-en="Healthcare Provider" data-ar="مقدم رعاية صحية">مقدم رعاية صحية</option>
+                                <option value="other" data-en="Other" data-ar="أخرى">أخرى</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" data-en="Message" data-ar="الرسالة">الرسالة</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="اكتب رسالتك هنا..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" data-en="Send Message" data-ar="إرسال الرسالة">إرسال الرسالة</button>
+                    </form>
+                    
+                    <!-- Success Message -->
+                    <div id="successMessage" class="success-message" style="display: none;">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                        <h3 data-en="Message Sent Successfully!" data-ar="تم إرسال الرسالة بنجاح!">تم إرسال الرسالة بنجاح!</h3>
+                        <p data-en="We will contact you soon. Thank you for reaching out to SleepCare Libya." data-ar="سنقوم بالاتصال بك قريباً. شكراً لتواصلك مع SleepCare Libya.">سنقوم بالاتصال بك قريباً. شكراً لتواصلك مع SleepCare Libya.</p>
+                    </div>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="contact-info-wrapper">
+                    <div class="contact-card">
+                        <h3 data-en="Contact Information" data-ar="معلومات الاتصال">معلومات الاتصال</h3>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 data-en="Location" data-ar="الموقع">الموقع</h4>
+                                <p data-en="Tripoli, Libya" data-ar="طرابلس، ليبيا">طرابلس، ليبيا</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 data-en="Phone" data-ar="الهاتف">الهاتف</h4>
+                                <p><a href="tel:+218123456789">+218 123 456 789</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon whatsapp">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p><a href="https://wa.me/218123456789" target="_blank">+218 123 456 789</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 data-en="Service Area" data-ar="منطقة الخدمة">منطقة الخدمة</h4>
+                                <p data-en="Libya & Tunisia" data-ar="ليبيا وتونس">ليبيا وتونس</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- WhatsApp Button -->
+                    <a href="https://wa.me/218123456789" class="btn btn-whatsapp-full" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        <span data-en="Chat on WhatsApp" data-ar="تواصل عبر واتساب">تواصل عبر واتساب</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Recent Submissions -->
+            <div class="recent-submissions" id="recentSubmissions" style="display: none;">
+                <h3 data-en="Recent Submissions" data-ar="آخر الرسائل">آخر الرسائل</h3>
+                <div class="submissions-list" id="submissionsList"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>SleepCare Libya</h3>
+                    <p data-en="Professional sleep care services in Libya with cross-border support." data-ar="رعاية النوم المهنية في ليبيا مع دعم عابر للحدود.">رعاية النوم المهنية في ليبيا مع دعم عابر للحدود.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-en="Quick Links" data-ar="روابط سريعة">روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html" data-en="Home" data-ar="الرئيسية">الرئيسية</a></li>
+                        <li><a href="services.html" data-en="Services" data-ar="الخدمات">الخدمات</a></li>
+                        <li><a href="doctors.html" data-en="Doctors" data-ar="الأطباء">الأطباء</a></li>
+                        <li><a href="about.html" data-en="About Us" data-ar="من نحن">من نحن</a></li>
+                        <li><a href="contact.html" data-en="Contact" data-ar="اتصل بنا">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-en="Contact Info" data-ar="معلومات الاتصال">معلومات الاتصال</h4>
+                    <ul>
+                        <li data-en="Tripoli, Libya" data-ar="طرابلس، ليبيا">طرابلس، ليبيا</li>
+                        <li><a href="tel:+218123456789">+218 123 456 789</a></li>
+                        <li><a href="https://wa.me/218123456789" data-en="WhatsApp" data-ar="واتساب">واتساب</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="disclaimer">
+                <p data-en="This platform does not provide medical diagnosis or treatment; it provides technical monitoring and reports. Medical decisions are the doctor's responsibility." data-ar="المنصة لا تقدم تشخيصاً أو علاجاً طبياً؛ هي تقدم متابعة تقنية وتقارير، والقرار الطبي مسؤولية الطبيب.">المنصة لا تقدم تشخيصاً أو علاجاً طبياً؛ هي تقدم متابعة تقنية وتقارير، والقرار الطبي مسؤولية الطبيب.</p>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 SleepCare Libya. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">جميع الحقوق محفوظة.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

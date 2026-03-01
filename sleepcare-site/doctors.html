@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SleepCare Libya - Doctor portal for monthly patient monitoring and reports">
+    <title>الأطباء - SleepCare Libya</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.svg" alt="SleepCare Libya Logo" width="40" height="40">
+                <span class="logo-text">SleepCare Libya</span>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" data-en="Home" data-ar="الرئيسية">الرئيسية</a></li>
+                <li><a href="services.html" data-en="Services" data-ar="الخدمات">الخدمات</a></li>
+                <li><a href="doctors.html" class="active" data-en="Doctors" data-ar="الأطباء">الأطباء</a></li>
+                <li><a href="about.html" data-en="About Us" data-ar="من نحن">من نحن</a></li>
+                <li><a href="contact.html" data-en="Contact" data-ar="اتصل بنا">اتصل بنا</a></li>
+            </ul>
+            
+            <div class="nav-controls">
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+                    <span class="lang-en">EN</span>
+                    <span class="lang-ar">AR</span>
+                </button>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-en="For Doctors" data-ar="للأطباء">للأطباء</h1>
+            <p data-en="Professional monitoring platform for sleep therapy" data-ar="منصة المراقبة المهنية لعلاج النوم">منصة المراقبة المهنية لعلاج النوم</p>
+        </div>
+    </section>
+
+    <!-- Doctor Benefits -->
+    <section class="doctor-benefits">
+        <div class="container">
+            <h2 class="section-title" data-en="Why Partner With Us" data-ar="لماذا الشراء معنا">لماذا الشراء معنا</h2>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                    </div>
+                    <h3 data-en="Monthly Reports" data-ar="التقارير الشهرية">التقارير الشهرية</h3>
+                    <p data-en="Receive comprehensive monthly reports for each patient including usage hours, AHI, leak rate, and compliance percentage." data-ar="استلم تقارير شهرية شاملة لكل مريض تشمل ساعات الاستخدام ومؤشر AHI ومعدل التسرب ونسبة الالتزام.">استلم تقارير شهرية شاملة لكل مريض تشمل ساعات الاستخدام ومؤشر AHI ومعدل التسرب ونسبة الالتزام.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="3" y1="9" x2="21" y2="9"></line>
+                            <line x1="9" y1="21" x2="9" y2="9"></line>
+                        </svg>
+                    </div>
+                    <h3 data-en="Data Dashboard" data-ar="لوحة البيانات">لوحة البيانات</h3>
+                    <p data-en="Access an online dashboard to view all your patients' therapy data in one place. Track progress over time." data-ar="الوصول إلى لوحة بيانات عبر الإنترنت لعرض جميع بيانات علاج مرضاك في مكان واحد. تتبع التقدم بمرور الوقت.">الوصول إلى لوحة بيانات عبر الإنترنت لعرض جميع بيانات علاج مرضاك في مكان واحد. تتبع التقدم بمرور الوقت.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3 data-en="Patient Management" data-ar="إدارة المرضى">إدارة المرضى</h3>
+                    <p data-en="Easily manage your patient roster. Add new patients, assign devices, and organize follow-up schedules." dataار="إدارة قائمة مرضاك بسهولة. أضف مرضى جدد، وعيّن أجهزة، ونظم جداول المتابعة.">إدارة قائمة مرضاك بسهولة. أضف مرضى جدد، وعيّن أجهزة، ونظم جداول المتابعة.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                    </div>
+                    <h3 data-en="Cross-Border Care" data-ar="رعاية عابرة للحدود">رعاية عابرة للحدود</h3>
+                    <p data-en="Collaborate with specialists in Tunisia for advanced consultations and second opinions when needed." data-ar="تعاون مع أخصائيين في تونس للاستشارات المتقدمة والآراء الثانية عند الحاجة.">تعاون مع أخصائيين في تونس للاستشارات المتقدمة والآراء الثانية عند الحاجة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Report Example -->
+    <section class="report-example">
+        <div class="container">
+            <h2 class="section-title" data-en="Sample Monthly Report" data-ar="نموذج تقرير شهري">نموذج تقرير شهري</h2>
+            
+            <div class="report-card">
+                <div class="report-header">
+                    <div class="report-patient">
+                        <h3>أحمد محمد</h3>
+                        <p data-en="Patient ID: SCP-2024-001" data-ar="رقم المريض: SCP-2024-001">رقم المريض: SCP-2024-001</p>
+                    </div>
+                    <div class="report-date">
+                        <span data-en="Report Period: January 2024" data-ar="فترة التقرير: يناير 2024">فترة التقرير: يناير 2024</span>
+                    </div>
+                </div>
+                
+                <div class="report-metrics">
+                    <div class="metric">
+                        <div class="metric-value">6.5</div>
+                        <div class="metric-label" data-en="AHI (Avg)" data-ar="مؤشر AHI (متوسط)">مؤشر AHI (متوسط)</div>
+                        <div class="metric-status good" data-en="Good" data-ar="جيد">جيد</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">7.2</div>
+                        <div class="metric-label" data-en="Leak Rate (L/min)" data-ar="معدل التسرب (لتر/دقيقة)">معدل التسرب (لتر/دقيقة)</div>
+                        <div class="metric-status good" data-en="Good" data-ar="جيد">جيد</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">5.8</div>
+                        <div class="metric-label" data-en="Usage (hrs/night)" data-ar="الاستخدام (ساعات/ليلة)">الاستخدام (ساعات/ليلة)</div>
+                        <div class="metric-status good" data-en="Good" data-ar="جيد">جيد</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">94%</div>
+                        <div class="metric-label" data-en="Compliance" data-ar="الالتزام">الالتزام</div>
+                        <div class="metric-status excellent" data-en="Excellent" data-ar="ممتاز">ممتاز</div>
+                    </div>
+                </div>
+                
+                <div class="report-notes">
+                    <h4 data-en="Notes" data-ar="ملاحظات">ملاحظات</h4>
+                    <p data-en="Patient shows excellent compliance. AHI has decreased from 12.3 to 6.5 over the past month. Continue current therapy. Next follow-up recommended in 3 months." data-ar="يُظهر المريض التزاماً ممتازاً. انخفض مؤشر AHI من 12.3 إلى 6.5 خلال الشهر الماضي. تابع العلاج الحالي. المتابعة التالية الموصى بها خلال 3 أشهر.">يُظهر المريض التزاماً ممتازاً. انخفض مؤشر AHI من 12.3 إلى 6.5 خلال الشهر الماضي. تابع العلاج الحالي. المتابعة التالية الموصى بها خلال 3 أشهر.</p>
+                </div>
+                
+                <div class="report-footer">
+                    <p data-en="Report generated by SleepCare Libya Technical Platform" data-ar="تم إنشاء التقرير بواسطة منصة SleepCare Libya التقنية">تم إنشاء التقرير بواسطة منصة SleepCare Libya التقنية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Revenue Share -->
+    <section class="revenue-section">
+        <div class="container">
+            <h2 class="section-title" data-en="Partnership Examples" data-ar="أمثلة الشراكة">أمثلة الشراكة</h2>
+            <p class="section-subtitle" data-en="Potential revenue share for doctors (examples only, not guarantees)" data-ar="حصة محتملة من الإيرادات للأطباء (أمثلة فقط، ليست ضمانات)">حصة محتملة من الإيرادات للأطباء (أمثلة فقط، ليست ضمانات)</p>
+            
+            <div class="revenue-grid">
+                <div class="revenue-card">
+                    <h3 data-en="Basic Partnership" data-ar="الشراكة الأساسية">الشراكة الأساسية</h3>
+                    <div class="revenue-amount">
+                        <span class="amount">10-15%</span>
+                        <span class="desc" data-en="of rental revenue per patient" data-ar="من إيرادات التأجير لكل مريض">من إيرادات التأجير لكل مريض</span>
+                    </div>
+                    <ul>
+                        <li data-en="Monthly patient reports" data-ar="تقارير شهرية للمرضى">تقارير شهرية للمرضى</li>
+                        <li data-en="Basic dashboard access" data-ar="وصول للوحة الأساسية">وصول للوحة الأساسية</li>
+                        <li data-en="Email support" data-ar="دعم عبر البريد الإلكتروني">دعم عبر البريد الإلكتروني</li>
+                    </ul>
+                </div>
+                
+                <div class="revenue-card featured">
+                    <div class="featured-badge" data-en="Popular" data-ar="شائع">شائع</div>
+                    <h3 data-en="Silver Partnership" data-ar="شراكة فضية">شراكة فضية</h3>
+                    <div class="revenue-amount">
+                        <span class="amount">15-20%</span>
+                        <span class="desc" data-en="of rental revenue per patient" data-ar="من إيرادات التأجير لكل مريض">من إيرادات التأجير لكل مريض</span>
+                    </div>
+                    <ul>
+                        <li data-en="Everything in Basic" data-ar="كل شيء في الأساسي">كل شيء في الأساسي</li>
+                        <li data-en="Priority report generation" data-ar="أولوية في إنشاء التقارير">أولوية في إنشاء التقارير</li>
+                        <li data-en="Direct WhatsApp support" data-ar="دعم واتساب مباشر">دعم واتساب مباشر</li>
+                        <li data-en="Tunisia consultation access" data-ar="وصول لاستشارات تونس">وصول لاستشارات تونس</li>
+                    </ul>
+                </div>
+                
+                <div class="revenue-card">
+                    <h3 data-en="Gold Partnership" data-ar="شراكة ذهبية">شراكة ذهبية</h3>
+                    <div class="revenue-amount">
+                        <span class="amount">20-25%</span>
+                        <span class="desc" data-en="of rental revenue per patient" data-ar="من إيرادات التأجير لكل مريض">من إيرادات التأجير لكل مريض</span>
+                    </div>
+                    <ul>
+                        <li data-en="Everything in Silver" data-ar="كل شيء في الفضي">كل شيء في الفضي</li>
+                        <li data-en="Dedicated account manager" data-ar="مدير حساب مخصص">مدير حساب مخصص</li>
+                        <li data-en="Custom reporting features" data-ar="ميزات تقارير مخصصة">ميزات تقارير مخصصة</li>
+                        <li data-en="Training sessions" data-ar="جلسات تدريب">جلسات تدريب</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <p class="revenue-disclaimer" data-en="* These are example figures for illustration purposes only. Actual revenue share depends on number of patients, device types, and partnership level. Contact us for details." data-ar="* هذه أرقام توضيحية فقط. حصة الإيرادات الفعلية تعتمد على عدد المرضى وأنواع الأجهزة ومستوى الشراكة. اتصل بنا للتفاصيل.">* هذه أرقام توضيحية فقط. حصة الإيرادات الفعلية تعتمد على عدد المرضى وأنواع الأجهزة ومستوى الشراكة. اتصل بنا للتفاصيل.</p>
+        </div>
+    </section>
+
+    <!-- Legal Disclaimer -->
+    <section class="legal-section">
+        <div class="container">
+            <div class="legal-box">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                <div>
+                    <h3 data-en="Important Legal Disclaimer" data-ar="إخلاء مسؤولية قانوني مهم">إخلاء مسؤولية قانوني مهم</h3>
+                    <p data-en="SleepCare Libya provides technical monitoring services and generates reports based on device data. We do not provide medical diagnosis or treatment. All medical decisions, including therapy adjustments, medication changes, and treatment plans, remain the sole responsibility of the treating physician. Our platform assists healthcare providers by offering technical data and reports, but does not replace clinical judgment. Doctors using our services must maintain their own medical licensing and comply with local regulations in Libya and Tunisia." data-ar="توفر SleepCare Libya خدمات المراقبة التقنية وتولد تقارير بناءً على بيانات الجهاز. نحن لا نقدم تشخيصاً طبياً أو علاجاً. تظل جميع القرارات الطبية، بما في ذلك تعديلات العلاج وتغييرات الأدوية وخطط العلاج، المسؤولية الوحيدة للطبيب المعالج. تساعد منصتنا مقدمي الرعاية الصحية من خلال تقديم بيانات وتقارير تقنية، لكنها لا تحل محل الحكم السريري. يجب على الأطباء الذين يستخدمون خدماتنا الحفاظ على ترخيصهم الطبي الخاص والامتثال للوائح المحلية في ليبيا وتونس.">توفر SleepCare Libya خدمات المراقبة التقنية وتولد تقارير بناءً على بيانات الجهاز. نحن لا نقدم تشخيصاً طبياً أو علاجاً. تظل جميع القرارات الطبية، بما في ذلك تعديلات العلاج وتغييرات الأدوية وخطط العلاج، المسؤولية الوحيدة للطبيب المعالج. تساعد منصتنا مقدمي الرعاية الصحية من خلال تقديم بيانات وتقارير تقنية، لكنها لا تحل محل الحكم السريري. يجب على الأطباء الذين يستخدمون خدماتنا الحفاظ على ترخيصهم الطبي الخاص والامتثال للوائح المحلية في ليبيا وتونس.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 data-en="Partner With Us" data-ar="شاركنا">شاركنا</h2>
+            <p data-en="Join our network of healthcare providers and help your patients receive better sleep therapy." data-ar="انضم إلى شبكتنا من مقدمي الرعاية الصحية ومساعدة مرضاك على الحصول على علاج نوم أفضل.">انضم إلى شبكتنا من مقدمي الرعاية الصحية ومساعدة مرضاك على الحصول على علاج نوم أفضل.</p>
+            <a href="contact.html" class="btn btn-primary" data-en="Contact Us Today" data-ar="تواصل معنا اليوم">تواصل معنا اليوم</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>SleepCare Libya</h3>
+                    <p data-en="Professional sleep care services in Libya with cross-border support." data-ar="رعاية النوم المهنية في ليبيا مع دعم عابر للحدود.">رعاية النوم المهنية في ليبيا مع دعم عابر للحدود.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-en="Quick Links" data-ar="روابط سريعة">روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html" data-en="Home" data-ar="الرئيسية">الرئيسية</a></li>
+                        <li><a href="services.html" data-en="Services" data-ar="الخدمات">الخدمات</a></li>
+                        <li><a href="doctors.html" data-en="Doctors" data-ar="الأطباء">الأطباء</a></li>
+                        <li><a href="about.html" data-en="About Us" data-ar="من نحن">من نحن</a></li>
+                        <li><a href="contact.html" data-en="Contact" data-ar="اتصل بنا">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-en="Contact Info" data-ar="معلومات الاتصال">معلومات الاتصال</h4>
+                    <ul>
+                        <li data-en="Tripoli, Libya" data-ar="طرابلس، ليبيا">طرابلس، ليبيا</li>
+                        <li><a href="tel:+218123456789">+218 123 456 789</a></li>
+                        <li><a href="https://wa.me/218123456789" data-en="WhatsApp" data-ar="واتساب">واتساب</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="disclaimer">
+                <p data-en="This platform does not provide medical diagnosis or treatment; it provides technical monitoring and reports. Medical decisions are the doctor's responsibility." data-ar="المنصة لا تقدم تشخيصاً أو علاجاً طبياً؛ هي تقدم متابعة تقنية وتقارير، والقرار الطبي مسؤولية الطبيب.">المنصة لا تقدم تشخيصاً أو علاجاً طبياً؛ هي تقدم متابعة تقنية وتقارير، والقرار الطبي مسؤولية الطبيب.</p>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 SleepCare Libya. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">جميع الحقوق محفوظة.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

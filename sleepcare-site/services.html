@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SleepCare Libya - CPAP/BIPAP rental plans and monitoring services in Libya">
+    <title>الخدمات - SleepCare Libya</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.svg" alt="SleepCare Libya Logo" width="40" height="40">
+                <span class="logo-text">SleepCare Libya</span>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" data-en="Home" data-ar="الرئيسية">الرئيسية</a></li>
+                <li><a href="services.html" class="active" data-en="Services" data-ar="الخدمات">الخدمات</a></li>
+                <li><a href="doctors.html" data-en="Doctors" data-ar="الأطباء">الأطباء</a></li>
+                <li><a href="about.html" data-en="About Us" data-ar="من نحن">من نحن</a></li>
+                <li><a href="contact.html" data-en="Contact" data-ar="اتصل بنا">اتصل بنا</a></li>
+            </ul>
+            
+            <div class="nav-controls">
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+                    <span class="lang-en">EN</span>
+                    <span class="lang-ar">AR</span>
+                </button>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-en="Our Services" data-ar="خدماتنا">خدماتنا</h1>
+            <p data-en="Professional CPAP/BIPAP rental and monitoring services" data-ar="تأجير ومتابعة أجهزة CPAP/BIPAP المهنية">تأجير ومتابعة أجهزة CPAP/BIPAP المهنية</p>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing">
+        <div class="container">
+            <h2 class="section-title" data-en="Rental Plans" data-ar="خطط التأجير">خطط التأجير</h2>
+            
+            <div class="pricing-grid">
+                <!-- Basic Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 data-en="Basic" data-ar="الأساسي">الأساسي</h3>
+                        <div class="price">
+                            <span class="currency">LD</span>
+                            <span class="amount">150</span>
+                            <span class="period" data-en="/month" data-ar="/شهر">/شهر</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li data-en="CPAP device rental" data-ar="تأجير جهاز CPAP">تأجير جهاز CPAP</li>
+                        <li data-en="Basic mask included" data-ar="كمامة أساسية مشمولة">كمامة أساسية مشمولة</li>
+                        <li data-en="Monthly data report" data-ar="تقرير بيانات شهري">تقرير بيانات شهري</li>
+                        <li data-en="Technical support" data-ar="دعم فني">دعم فني</li>
+                        <li data-en="Device maintenance" data-ar="صيانة الأجهزة">صيانة الأجهزة</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline" data-en="Choose Plan" data-ar="اختر الخطة">اختر الخطة</a>
+                </div>
+                
+                <!-- Standard Plan -->
+                <div class="pricing-card featured">
+                    <div class="featured-badge" data-en="Most Popular" data-ar="الأكثر شعبية">الأكثر شعبية</div>
+                    <div class="pricing-header">
+                        <h3 data-en="Standard" data-ar="القياسي">القياسي</h3>
+                        <div class="price">
+                            <span class="currency">LD</span>
+                            <span class="amount">250</span>
+                            <span class="period" data-en="/month" data-ar="/شهر">/شهر</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li data-en="BIPAP device rental" data-ar="تأجير جهاز BIPAP">تأجير جهاز BIPAP</li>
+                        <li data-en="Premium mask included" data-ar="كمامة فاخرة مشمولة">كمامة فاخرة مشمولة</li>
+                        <li data-en="Detailed monthly reports" data-ar="تقارير شهرية مفصلة">تقارير شهرية مفصلة</li>
+                        <li data-en="Priority technical support" data-ar="دعم فني أولوية">دعم فني أولوية</li>
+                        <li data-en="Free device exchange" data-ar="تبديل جهاز مجاني">تبديل جهاز مجاني</li>
+                        <li data-en="Humidifier included" data-ar="مرطب مشمول">مرطب مشمول</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary" data-en="Choose Plan" data-ar="اختر الخطة">اختر الخطة</a>
+                </div>
+                
+                <!-- Premium Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 data-en="Premium" data-ar="المميز">المميز</h3>
+                        <div class="price">
+                            <span class="currency">LD</span>
+                            <span class="amount">400</span>
+                            <span class="period" data-en="/month" data-ar="/شهر">/شهر</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li data-en="Auto-CPAP device rental" data-ar="تأجير جهاز Auto-CPAP">تأجير جهاز Auto-CPAP</li>
+                        <li data-en="Full face mask included" data-ar="كمامة كاملة الوجه مشمولة">كمامة كاملة الوجه مشمولة</li>
+                        <li data-en="Weekly monitoring" data-ar="مراقبة أسبوعية">مراقبة أسبوعية</li>
+                        <li data-en="Doctor consultation included" data-ar="استشارة طبيب مشمولة">استشارة طبيب مشمولة</li>
+                        <li data-en="Tunisia follow-up option" data-ar="خيار متابعة تونس">خيار متابعة تونس</li>
+                        <li data-en="24/7 support" data-ar="دعم على مدار الساعة">دعم على مدار الساعة</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline" data-en="Choose Plan" data-ar="اختر الخطة">اختر الخطة</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Monitoring Subscription -->
+    <section class="monitoring">
+        <div class="container">
+            <div class="monitoring-box">
+                <div class="monitoring-content">
+                    <h2 data-en="Monthly Monitoring Subscription" data-ar="اشتراك المتابعة الشهرية">اشتراك المتابعة الشهرية</h2>
+                    <p data-en="Add professional monitoring to any device. Get detailed reports and expert analysis." data-ar="أضف مراقبة احترافية لأي جهاز. احصل على تقارير مفصلة وتحليلات من الخبراء.">أضف مراقبة احترافية لأي جهاز. احصل على تقارير مفصلة وتحليلات من الخبراء.</p>
+                    <ul>
+                        <li data-en="Monthly compliance reports" data-ar="تقارير الالتزام الشهرية">تقارير الالتزام الشهرية</li>
+                        <li data-en="AHI and leak analysis" data-ar="تحليل AHI والتسرب">تحليل AHI والتسرب</li>
+                        <li data-en="Usage hours tracking" data-ar="تتبع ساعات الاستخدام">تتبع ساعات الاستخدام</li>
+                        <li data-en="Doctor report sharing" data-ar="مشاركة التقارير مع الطبيب">مشاركة التقارير مع الطبيب</li>
+                        <li data-en="Tunisia specialist option" data-ar="خيار أخصائي تونس">خيار أخصائي تونس</li>
+                    </ul>
+                    <div class="monitoring-price">
+                        <span class="price-amount">50 LD</span>
+                        <span class="price-period" data-en="per month" data-ar="شهرياً">شهرياً</span>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary" data-en="Add Monitoring" data-ar="أضف المتابعة">أضف المتابعة</a>
+                </div>
+                <div class="monitoring-image">
+                    <svg width="200" height="200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add-ons Section -->
+    <section class="addons">
+        <div class="container">
+            <h2 class="section-title" data-en="Add-ons & Accessories" data-ar="الإضافات والاكسسوارات">الإضافات والاكسسوارات</h2>
+            
+            <div class="addons-grid">
+                <div class="addon-card">
+                    <div class="addon-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>
+                        </svg>
+                    </div>
+                    <h3 data-en="Masks" data-ar="الكمامات">الكمامات</h3>
+                    <ul>
+                        <li data-en="Nasal mask - 30 LD" data-ar="كمامة أنفية - 30 دينار">كمامة أنفية - 30 دينار</li>
+                        <li data-en="Full face mask - 50 LD" data-ar="كمامة كاملة الوجه - 50 دينار">كمامة كاملة الوجه - 50 دينار</li>
+                        <li data-en="Nasal pillows - 25 LD" data-ar="وسائد أنفية - 25 دينار">وسائد أنفية - 25 دينار</li>
+                    </ul>
+                </div>
+                
+                <div class="addon-card">
+                    <div class="addon-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                        </svg>
+                    </div>
+                    <h3 data-en="Filters" data-ar="الفلاتر">الفلاتر</h3>
+                    <ul>
+                        <li data-en="Disposable filters - 5 LD" data-ar="فلاتر قابلة للتصرف - 5 دينارات">فلاتر قابلة للتصرف - 5 دينارات</li>
+                        <li data-en="HEPA filters - 15 LD" data-ar="فلاتر HEPA - 15 دينار">فلاتر HEPA - 15 دينار</li>
+                    </ul>
+                </div>
+                
+                <div class="addon-card">
+                    <div class="addon-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path>
+                            <line x1="4" y1="22" x2="4" y2="15"></line>
+                        </svg>
+                    </div>
+                    <h3 data-en="Tubing" data-ar="الخراطيم">الخراطيم</h3>
+                    <ul>
+                        <li data-en="Standard tubing - 10 LD" data-ar="خرطوم قياسي - 10 دينارات">خرطوم قياسي - 10 دينارات</li>
+                        <li data-en="Heated tubing - 25 LD" data-ar="خرمام مدفأ - 25 دينار">خرمام مدفأ - 25 دينار</li>
+                    </ul>
+                </div>
+                
+                <div class="addon-card">
+                    <div class="addon-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                        </svg>
+                    </div>
+                    <h3 data-en="Maintenance" data-ar="الصيانة">الصيانة</h3>
+                    <ul>
+                        <li data-en="Deep cleaning - 40 LD" data-ar="تنظيف عميق - 40 دينار">تنظيف عميق - 40 دينار</li>
+                        <li data-en="Parts replacement - varies" data-ar="استبدال القطع - يختلف">استبدال القطع - يختلف</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Disclaimer Box -->
+    <section class="disclaimer-section">
+        <div class="container">
+            <div class="disclaimer-box">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="16" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                </svg>
+                <div>
+                    <h3 data-en="Important Information" data-ar="معلومات مهمة">معلومات مهمة</h3>
+                    <p data-en="All prices are subject to change based on device model and availability. Monthly monitoring requires a compatible CPAP/BIPAP device. Medical decisions should always be made in consultation with a qualified healthcare provider." data-ar="جميع الأسعار قابلة للتغيير حسب طراز الجهاز والتوفر. تتطلب المتابعة الشهرية جهاز CPAP/BIPAP متوافق. يجب اتخاذ القرارات الطبية دائماً بالتشاور مع مقدم رعاية صحية مؤهل.">جميع الأسعار قابلة للتغيير حسب طراز الجهاز والتوفر. تتطلب المتابعة الشهرية جهاز CPAP/BIPAP متوافق. يجب اتخاذ القرارات الطبية دائماً بالتشاور مع مقدم رعاية صحية مؤهل.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>SleepCare Libya</h3>
+                    <p data-en="Professional sleep care services in Libya with cross-border support." data-ar="رعاية النوم المهنية في ليبيا مع دعم عابر للحدود.">رعاية النوم المهنية في ليبيا مع دعم عابر للحدود.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-en="Quick Links" data-ar="روابط سريعة">روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html" data-en="Home" data-ar="الرئيسية">الرئيسية</a></li>
+                        <li><a href="services.html" data-en="Services" data-ar="الخدمات">الخدمات</a></li>
+                        <li><a href="doctors.html" data-en="Doctors" data-ar="الأطباء">الأطباء</a></li>
+                        <li><a href="about.html" data-en="About Us" data-ar="من نحن">من نحن</a></li>
+                        <li><a href="contact.html" data-en="Contact" data-ar="اتصل بنا">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-en="Contact Info" data-ar="معلومات الاتصال">معلومات الاتصال</h4>
+                    <ul>
+                        <li data-en="Tripoli, Libya" data-ar="طرابلس، ليبيا">طرابلس، ليبيا</li>
+                        <li><a href="tel:+218123456789">+218 123 456 789</a></li>
+                        <li><a href="https://wa.me/218123456789" data-en="WhatsApp" data-ar="واتساب">واتساب</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="disclaimer">
+                <p data-en="This platform does not provide medical diagnosis or treatment; it provides technical monitoring and reports. Medical decisions are the doctor's responsibility." data-ar="المنصة لا تقدم تشخيصاً أو علاجاً طبياً؛ هي تقدم متابعة تقنية وتقارير، والقرار الطبي مسؤولية الطبيب.">المنصة لا تقدم تشخيصاً أو علاجاً طبياً؛ هي تقدم متابعة تقنية وتقارير، والقرار الطبي مسؤولية الطبيب.</p>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 SleepCare Libya. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">جميع الحقوق محفوظة.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
